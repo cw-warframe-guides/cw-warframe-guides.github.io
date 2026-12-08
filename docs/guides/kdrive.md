@@ -1,6 +1,6 @@
 ---
 template: guide.html
-last_updated: April 2026
+last_updated: November 2026
 ---
 
 # K-Drives
@@ -39,10 +39,9 @@ I'm just built better.
 ---
 ## Building your K-Drives
 
-K-Drives mastery is stored in the board part, and the rest of the parts are purely cosmetic. Since only the board grants mastery, the real meta is looking as sleek as possible. The cooler your board, the more skilled a K-Drive user you are!
+K-Drives mastery is stored in the board part, and the rest of the parts are mainly cosmetic. Here's the real meta for K-Drives, coming from a champ. First, the cooler your board, the more skilled a K-Drive user you are! Second color matters: red K-drives go faster, black K-drives are tougher, and purple K-drives are less detectable by enemies. Third and most importantly, if you're not flexing your 8 forma K-Drive board, you ain't a real one. 
 
-Most K-Drive parts can be bought from the Ventkids on Fortuna, and all boards are crafted 
-through Rocky at the Ventkid hideout. However, The infested board and its parts are earned by completing specific races on the Cambion Drift. You technically don't need to build a full infested board, but how else are you going to prove how skilled you are? The Feverspine board is earned by completing the Dead Drop race. The remaining parts come from Exocrine Flow (Nodulite), Muck and Mire (Gristleback), and Pride Before a Fall (Steeba).
+Most K-Drive parts can be bought from the Ventkids on Fortuna, and all boards are crafted through Rocky at the Ventkid hideout. However, The infested board and its parts are earned by completing specific races on the Cambion Drift. You technically don't need to build a full infested board, but how else are you going to prove how skilled you are? The Feverspine board is earned by completing the Dead Drop race. The remaining parts come from Exocrine Flow (Nodulite), Muck and Mire (Gristleback), and Pride Before a Fall (Steeba).
 
 <figure style="text-align: center; width: 70%; margin: 0 auto; min-width: min(300px, 100%);">
   <img src="../../images/kdrive/my-board.webp" alt="My Board" class="bordered" style="width: 100%;">
