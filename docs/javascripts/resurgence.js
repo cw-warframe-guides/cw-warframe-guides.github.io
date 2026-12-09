@@ -4,7 +4,7 @@
 
   var CACHE_KEY = 'wf_resurgence_v1';
 
-  var WEAPON_EXCLUSIONS = { 'Sagek Prime': true, 'Galariak Prime': true, 'Akbronco Prime': true };
+  var WEAPON_EXCLUSIONS = { 'Sagek Prime': true, 'Galariak Prime': true, 'Akbronco Prime': true, 'War Prime': true };
 
   var FRAME_EXTRA_WEAPONS = {
     'Frost Prime':   [{ name: 'Latron Prime',        wiki: 'https://wiki.warframe.com/w/Latron_Prime' },
